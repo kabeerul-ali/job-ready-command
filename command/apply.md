@@ -1,0 +1,2 @@
+# Apply
+Read actual JD and candidate profile, verify eligibility and duplicates. Prepare truthful tailored resume and answers; show exact application details for approval. Use supported submission mechanism only; otherwise give direct link and prepared answers. Never bypass CAPTCHA or platform restrictions. Record Applied only on confirmation, with application ID/source/date. If uncertain mark Submission unverified and reconcile before retry.
