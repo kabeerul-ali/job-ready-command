@@ -1,2 +1,0 @@
-# Find jobs
-Search LinkedIn, Internshala, official careers and accessible job boards. Prioritize recent verified open listings, fresher and internship eligibility. Score skills 40, eligibility 30, preferences 20, freshness 10; explain unknowns and exclude mandatory eligibility failures. Check blocked entities and existing applications. Show role, company, location, salary if published, date, source, direct link, match breakdown and missing skills. Do not invent vacancies. Hidden opportunities must be labeled speculative unless hiring evidence exists.
