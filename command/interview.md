@@ -1,2 +1,0 @@
-# Interview
-Research actual company and JD; identify interview format if known. Prepare technical MERN/JS/DSA/API/database questions, project discussion, HR answers and mock interview. Use simple spoken English and Hinglish explanations when helpful. Never invent candidate experience. Ask one mock question at a time, score and improve answer. Track confirmed interview dates and preparation gaps.
