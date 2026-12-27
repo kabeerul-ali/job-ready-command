@@ -1,0 +1,2 @@
+# Automation
+Project instructions alone do not run in background. If scheduling tools exist, ask user for cadence/timezone and configure only approved monitoring. Report new replies and opportunities; do not send or apply unattended. Maintain per-source checkpoints and report failures.
