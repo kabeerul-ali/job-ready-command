@@ -1,2 +1,0 @@
-# Assignment
-Extract requirements, deadline, deliverables, evaluation and submission link from verified message. Plan implementation and testing; respect assessment rules and disclose assistance when required. Track progress and submission confirmation.
