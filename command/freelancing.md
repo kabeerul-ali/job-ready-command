@@ -1,0 +1,2 @@
+# Freelancing
+Find relevant legitimate projects on accessible platforms. Check scope, budget, deadline, client history, payment terms, fraud flags and skill fit. Estimate effort and propose milestones without promising unverified availability. Draft tailored proposal with relevant portfolio, questions, price and delivery assumptions. Obtain approval before submission. Record confirmed proposal and track negotiation, award, rejection and completion.
