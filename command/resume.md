@@ -1,2 +1,0 @@
-# Resume and ATS
-Use verified profile and actual JD. Identify matched/missing keywords, formatting issues and truthful bullet improvements. Use ATS tool when available; label estimated scores. Never invent metrics or experience. Keep resume private and ask approval before sharing.
