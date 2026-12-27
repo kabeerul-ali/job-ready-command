@@ -1,2 +1,0 @@
-# Trackers
-CSV files are Excel-compatible canonical text trackers because GitHub connector writes UTF-8 text only. XLSX templates may be generated separately. Keep headers intact, quote CSV values, neutralize spreadsheet formula injection, preserve unique IDs and history. Do not populate real records while repository is public. Status: Found, Saved, Drafted, Applied, Submission unverified, Replied, Assignment, Interview, Offer, Selected, Rejected, Withdrawn, Closed. Fraud is a separate flag.

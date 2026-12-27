@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6953e7">
+<meta name="description" content="Learn natural English from Hindi: grammar, vocabulary, stories, conversation and developer interviews.">
+<title>SpeakUp — Hindi to professional English</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="curriculum.js"></script>
+<script defer src="practice-data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="brand-mark">S<span>✦</span></span><span>SpeakUp<small>हिंदी से English</small></span></a>
+    <nav id="nav"></nav>
+    <div class="sidebar-bottom">
+      <div class="side-goal"><span class="side-emoji">🎯</span><strong>Your daily goal</strong><small>रोज़ थोड़ा, आगे बहुत।</small><div class="track"><div id="side-progress"></div></div><small id="side-time">0 / 120 min</small></div>
+      <button id="theme-toggle" class="nav-btn">☾ <span>Dark mode</span></button>
+    </div>
+  </aside>
+  <main class="main" id="main">
+    <header class="topbar">
+      <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="breadcrumbs"><span>My classroom</span><span> / </span><strong id="page-name">Overview</strong></div>
+      <div class="top-actions">
+        <span class="pill xp-pill" title="Experience points">⚡ <b id="xp-value">0 XP</b></span>
+        <span class="pill streak-pill" title="Learning streak">🔥 <b id="streak-value">0</b></span>
+        <button class="avatar" id="profile-button" title="Open progress and preferences">K</button>
+      </div>
+    </header>
+    <div id="view" class="view" tabindex="-1"></div>
+  </main>
+</div>
+<div id="overlay" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript>Please enable JavaScript to use SpeakUp.</noscript>
+</body>
+</html>

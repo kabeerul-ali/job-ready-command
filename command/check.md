@@ -1,2 +1,0 @@
-# Check
-Check authorized Gmail, Internshala and LinkedIn job-related messages, application updates and accessible profile notifications. Use last successful per-source checkpoint; include relevant unread messages. Report interviews, assignments, replies, offers, rejections, deadlines, source links and required actions. Draft replies when needed; send only after approval. Update verified statuses in trackers, preserve history and avoid repeated alerts. Report inaccessible sources explicitly; do not advance failed checkpoints.

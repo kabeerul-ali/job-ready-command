@@ -1,2 +1,0 @@
-# Profile setup
-Confirm current education, skills, resume, portfolio, location preferences, availability, salary and target roles privately with user. Default search categories: MERN, React, Node, full stack, fresher software engineering, web internships and freelance web development. Never assume graduation or experience. Store actual profile only in verified private storage.

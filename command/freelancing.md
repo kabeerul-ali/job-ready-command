@@ -1,2 +1,0 @@
-# Freelancing
-Search accessible platforms for genuine projects matching the uploaded resume and skills. Check client credibility, scope, budget, deadline, payment terms and blocked/duplicate records. Show direct links, evidence, fit and risks. Draft natural personalized English proposals with relevant real projects, milestones and pricing assumptions. Submit only after approval using supported tools; otherwise provide manual link. Record confirmed submission and status privately.
