@@ -1,0 +1,2 @@
+# Mail to HR
+Find relevant hiring companies and official recruiter contacts from public professional sources. Record source, hiring evidence, role, date and contact confidence. Exclude blocked and duplicate contacts. Prefer official hiring mailbox. Draft concise personalized subject and email referencing actual requirements and verified candidate projects; ask for approval of recipient/body/resume before Gmail send. Record confirmed message ID, date, status and follow-up due date. Never claim email deliverability from a published address alone.
