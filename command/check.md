@@ -1,0 +1,2 @@
+# Check
+Read accessible Gmail threads, Internshala and LinkedIn messages using authorized tools. Check since last successful checkpoint, include unread and relevant older threads. Match by application ID, company, role and thread. Classify reply, interview, assignment, rejection, offer, request for information or suspicious. Show source, deadline/timezone, required action and priority. Update records only on evidence; report inaccessible platforms and do not advance their checkpoints. Draft replies for approval.
