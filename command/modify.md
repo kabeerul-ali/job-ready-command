@@ -1,2 +1,0 @@
-# Modify
-Read current module and rules. Identify requested change, affected files and compatibility. Preserve unrelated behavior and records. Use latest blob SHA for updates; verify committed contents. Summarize changes and blockers. Never weaken privacy, truthful reporting or approval safeguards.
