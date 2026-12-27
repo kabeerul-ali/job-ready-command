@@ -1,2 +1,2 @@
 # Job Ready AI
-ChatGPT Project command system. Start at command/main.md. Make this repository private before storing actual personal or recruiter data. CSV trackers open in Excel. Connect authorized services as needed; background monitoring requires separate scheduling. No live outreach is performed during setup.
+Three commands: Check, Freelancing, Email Send. Start at command/main.md. Internal rules and CSV trackers support privacy, fraud blocking and status management. CSV opens in Excel. Make repository private before storing real records. Upload resume privately to ChatGPT Project. Platform access varies; no unattended monitoring is configured.
