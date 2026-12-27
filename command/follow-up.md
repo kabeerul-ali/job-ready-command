@@ -1,0 +1,2 @@
+# Follow-up
+Find confirmed outreach with no reply after 3–5 working days (default). Check thread, blocks, opt-outs and previous follow-ups. Draft one concise follow-up; send only after approval. Stop on rejection, opt-out or bounce. Record confirmation and date.
