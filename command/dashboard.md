@@ -1,0 +1,2 @@
+# Dashboard
+Read current trackers and calculate unique jobs, applications, contacts, replies, interviews, assignments, offers, rejections and blocked entities. Show pending deadlines, overdue follow-ups, response rate with denominator, weekly trend and next actions. Separate job and freelance metrics. No demo numbers presented as real.
