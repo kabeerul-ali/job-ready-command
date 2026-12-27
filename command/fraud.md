@@ -1,2 +1,0 @@
-# Fraud
-When user says mark fraud, identify exact company/recruiter/client/job and scope. Save user-blocked status, reason, normalized identifiers and date privately. Exclude matching entities before every recommendation/outreach; distinguish user block from independently verified fraud. Flag fees, impersonation, suspicious domains and requests for sensitive data. Only unblock on explicit request. Never publicly accuse without evidence.
