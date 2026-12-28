@@ -34,3 +34,7 @@ node --test tests/content.test.cjs
 ```
 
 Current content: 106 lessons, 269 word/phrase/verb-form cards, 12 stories, 15 role-play conversations, 20 interview questions and generated practice quizzes.
+
+## Reading Library
+
+Six original graded mini-books (A1–B1) with 24 connected chapters, 72 bilingual passages, 72 glossary entries and 48 comprehension questions. Includes a searchable library, level/genre filters, Hindi on/off, text size, browser read-aloud, chapter resume and completed chapter progress. Complete both questions to earn 10 XP once per chapter. The books are original short readers for language practice, not published full-length novels.
